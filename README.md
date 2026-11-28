@@ -27,7 +27,7 @@ The `dist/` folder is a standalone static website. All fonts, styles, scripts, p
 2. Under **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source.
 3. Push to `main` or run the **Deploy GitHub Pages** workflow manually.
 
-The included workflow checks the collection, builds only public website files, and deploys `dist/`. Relative asset paths work under a repository subpath such as `https://owner.github.io/robot-task-gallery/`. A repository has not been created or published automatically.
+The included workflow checks the collection, builds only public website files, and deploys `dist/`. Relative asset paths work under a repository subpath such as `https://owner.github.io/robot-task-gallery/`. Repository: https://github.com/hundredthtree-OvO/VisibleLibero. GitHub Pages is configured to use this workflow.
 
 ## Content
 

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="Understand LIBERO robotics tasks through video. Explore all 20 Object and Spatial tasks, with original instructions and plain-English explanations.">
+  <title>LIBERO — Robot Task Gallery</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#explore">Skip to tasks</a>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Robot Task Gallery home"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m16 3 12 7v13l-12 7L4 23V10Z" stroke="currentColor" stroke-width="2"/><path d="m4 10 12 7 12-7M16 17v13M10 6.5l12 7" stroke="currentColor" stroke-width="2"/></svg><span>robot task gallery<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a class="nav-active" href="#explore">Explore tasks</a><a href="#about">About LIBERO <span aria-hidden="true">↗</span></a></nav>
+    <span class="header-note"><span></span> A visual field guide</span>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span class="tiny-cross">✳</span> THE ROBOTICS TASK ATLAS <span class="edition">/ 01</span></p>
+        <h1 id="hero-title">A task is worth<br><span>seeing.</span></h1>
+        <p class="hero-description">Explore what robots are asked to do.<br>One instruction. One video. A clearer picture.</p>
+        <a class="explore-link" href="#explore">Explore LIBERO <span aria-hidden="true">↘</span></a>
+        <div class="hero-stats"><div><strong>20</strong><span>tasks to explore</span></div><div><strong>02</strong><span>task suites</span></div><div><strong>02</strong><span>camera views</span></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-topline"><span><i></i> INSIDE THE BENCHMARK</span><span>LIBERO / SPATIAL</span></div>
+        <button class="featured" id="featured" disabled aria-label="Play featured Spatial task"><img id="featured-poster" src="posters/spatial-00.jpg" alt="Two views of a robot arm, a black bowl, a plate, and a ramekin on a table" fetchpriority="high"><span class="feature-play" aria-hidden="true">▶</span><span class="featured-hint">See the task in action <span>↗</span></span></button>
+        <div class="camera-strip"><span><span class="camera-icon" aria-hidden="true">◉</span> Workspace camera</span><span><span class="camera-icon" aria-hidden="true">◉</span> Wrist camera</span></div>
+        <div class="visual-caption"><span class="mini-label">THE IDEA</span><p>Same bowl. Same goal.<br><strong>A different spatial relationship.</strong></p><span class="caption-index" aria-hidden="true">01—10</span></div>
+      </div>
+    </section>
+
+    <section class="catalog" id="explore" aria-labelledby="catalog-title">
+      <div class="section-heading"><div><p class="eyebrow">BENCHMARK COLLECTION</p><h2 id="catalog-title">Explore LIBERO<span class="heading-dot">.</span></h2></div><p class="section-aside">Small actions. Different challenges.<br>Pick a task to see how it works.</p></div>
+      <div class="toolbar"><div class="suite-tabs" role="group" aria-label="Filter by task suite"><button data-suite="all" class="active" aria-pressed="true">All tasks <span>20</span></button><button data-suite="object" aria-pressed="false"><i class="dot object-dot"></i>Object <span>10</span></button><button data-suite="spatial" aria-pressed="false"><i class="dot spatial-dot"></i>Spatial <span>10</span></button></div><div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7"/></svg><label class="sr-only" for="task-search">Search tasks, objects, or instructions</label><input id="task-search" type="search" placeholder="Search tasks, objects, relations…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div></div>
+      <div class="suite-intro" id="suite-intro"><div class="intro-icon" aria-hidden="true">↗</div><div><h3 id="suite-title">Two ways to understand a task</h3><p id="suite-description">Object tasks change what to pick up. Spatial tasks change where to find it.</p></div><span class="intro-label" id="intro-label">OBJECT + SPATIAL</span></div>
+      <div class="results-line"><p id="results-count" role="status" aria-live="polite">Loading tasks…</p><span>Click any video to explore <span aria-hidden="true">↗</span></span></div>
+      <div class="task-grid" id="task-grid" aria-busy="true"></div>
+      <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">⌕</span><h3>No tasks found</h3><p>Try an object like “milk” or a relation like “next to”.</p><button id="reset-filters">Reset filters</button></div>
+      <div class="load-error" id="load-error" role="alert" hidden><h3>The task collection could not load.</h3><p>Check your connection and reload the page.</p><button id="retry-load">Try again</button></div>
+      <noscript><p class="notice">Enable JavaScript to search and play the task collection. You can also <a href="data/tasks.json">read the task list</a>.</p></noscript>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title"><div><p class="eyebrow">A LITTLE CONTEXT</p><h2 id="about-title">What is LIBERO?</h2></div><div class="about-copy"><p>LIBERO is a benchmark for studying how robots transfer knowledge between manipulation tasks. Each task pairs a language instruction with a simulated scene and a goal.</p><p>This collection starts with two suites: <strong>Object</strong>, where the target grocery item changes, and <strong>Spatial</strong>, where the bowl is identified by its location. Each video shows one successful execution, with workspace and wrist views side by side.</p><a href="https://libero-project.github.io/" target="_blank" rel="noopener noreferrer">Visit the LIBERO project <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer><a class="footer-brand" href="./">robot task gallery.</a><span>A closer look at what robots do.</span><a href="#top" id="back-to-top">Back to top ↑</a></footer>
+
+  <dialog id="task-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-explanation"><div class="dialog-shell"><div class="dialog-top"><span id="dialog-id" class="eyebrow"></span><button class="close-button" id="close-dialog" aria-label="Close task video">×</button></div><div class="player-wrap"><video id="task-video" controls playsinline preload="none"></video></div><div class="dialog-content"><div class="dialog-title-line"><span id="dialog-suite" class="suite-tag"></span><span class="dialog-number" id="dialog-position"></span></div><h2 id="dialog-title"></h2><p class="instruction-label">ORIGINAL INSTRUCTION</p><p id="dialog-instruction" class="dialog-instruction"></p><p id="dialog-explanation"></p><div class="task-facts"><div><span>Target</span><strong id="dialog-target"></strong></div><div><span>Destination</span><strong id="dialog-destination"></strong></div><div><span>Views</span><strong>Workspace + wrist</strong></div></div><p class="playback-error" id="playback-error" role="alert" hidden>Video playback is unavailable. <a id="video-direct" href="">Open the video directly ↗</a></p><div class="dialog-bottom"><button id="previous-task">← Previous task</button><span>Use ← / → to browse · Esc to close</span><button id="next-task">Next task →</button></div></div></div></dialog>
+</body>
+</html>
